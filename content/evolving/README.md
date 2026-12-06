@@ -11,6 +11,7 @@ until then it may change or be dropped.
 |---|---|---|---|
 | [session handoff](session-handoff.md) | `docs/next-session.md` + `docs/sessions/` | cecil, this repo | each session re-deriving where things stand |
 | [ideas inbox](ideas-inbox.md) | `docs/ideas/` | cecil, this repo | ideas lost, or acted on mid-task |
+| [ideas repo](ideas-repo.md) | a private repo + Claude project | the author's own ideas | ideas and plans living only in chats; stale statuses |
 
 To propose one: a page here with `status: trial`, the failure it prevents, where it's in use,
 and open questions. Log what hurts while using it as [papercuts](../principles/papercuts.md).

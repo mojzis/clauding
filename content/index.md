@@ -30,7 +30,8 @@ Strong models follow short rules well: text gets most of the way, a small checke
 ## Evolving
 
 Practices on trial, not in the rules yet: [session handoff](evolving/session-handoff.md),
-[ideas inbox](evolving/ideas-inbox.md). [All](evolving/README.md).
+[ideas inbox](evolving/ideas-inbox.md),
+[repo-backed Claude project](evolving/repo-backed-project.md). [All](evolving/README.md).
 
 ## Scaffold
 

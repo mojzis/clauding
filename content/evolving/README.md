@@ -11,6 +11,7 @@ until then it may change or be dropped.
 |---|---|---|---|
 | [session handoff](session-handoff.md) | `docs/next-session.md` + `docs/sessions/` | cecil, this repo | each session re-deriving where things stand |
 | [ideas inbox](ideas-inbox.md) | `docs/ideas/` | cecil, this repo | ideas lost, or acted on mid-task |
+| [repo-backed Claude project](repo-backed-project.md) | the repo's `CLAUDE.md`, files, `TODO.md`; project settings say only "follow CLAUDE.md" | the author's ideas project | rules and plans scattered across instructions, memory and artifacts |
 | [ideas repo](ideas-repo.md) | a private repo + Claude project | the author's own ideas | ideas and plans living only in chats; stale statuses |
 
 To propose one: a page here with `status: trial`, the failure it prevents, where it's in use,

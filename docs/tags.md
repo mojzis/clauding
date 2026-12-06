@@ -23,3 +23,4 @@ Applies to `docs/**` and `content/**`.
 - `evolving`: practices on trial, not yet in the rules
 - `handoff`: where a session left off, what the next one picks up
 - `ideas`: parked ideas, captured mid-task
+- `claude-project`: running a claude.ai project from a git repo

@@ -11,6 +11,9 @@ is the only copy of anything worth keeping.
 The [ideas inbox](ideas-inbox.md) is the same move inside one repo. This is the level above:
 ideas before they have a repo, and a record of every project.
 
+The general setup underneath (rules, memory and plans in the repo, not in project settings)
+is the [repo-backed Claude project](repo-backed-project.md); this page adds the ideas layer.
+
 ## Why
 
 | without it | failure |
